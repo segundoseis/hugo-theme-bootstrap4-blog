@@ -4,7 +4,7 @@ A simple but opinionated [Hugo](https://gohugo.io) theme geared towards blog-sty
 ![Screenshot](https://raw.githubusercontent.com/alanorth/hugo-theme-bootstrap4-blog/master/screenshot.png "Screenshot")
 
 See [picturingjordan.com](https://picturingjordan.com) for an example of this theme in use.
-
+_
 ## Features
 
 - Responsive design
